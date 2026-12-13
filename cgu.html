@@ -2,6 +2,7 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
+<meta name="theme-color" content="#101828">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CGU – Ekiroute</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -10,11 +11,12 @@
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
 <body>
+<a class="evitement" href="#contenu">Aller au contenu</a>
 <nav><div class="wrap">
-  <a class="logo" href="index.html"><span class="mk">E<b>k</b></span>Ekiroute</a>
+  <a class="logo" href="index.html"><span class="mk" aria-hidden="true">E<b>k</b></span><span translate="no">Ekiroute</span></a>
   <div class="liens"><a href="index.html">Accueil</a><a href="cgu.html">CGU</a><a href="confidentialite.html">Confidentialité</a><a href="suppression-compte.html">Supprimer mon compte</a></div>
 </div></nav>
-<main class="band"><div class="doc">
+<main class="band" id="contenu"><div class="doc">
 <h1>Conditions générales d'utilisation</h1>
 <p class="maj">Dernière mise à jour : 13 décembre 2026 · <a href="#mentions-legales">Mentions légales</a> en bas de page</p>
 
@@ -75,11 +77,11 @@
 <p>Les CGU peuvent évoluer. L'utilisateur est informé des modifications importantes dans l'application avant leur entrée en vigueur.</p>
 
 <h2>Article 12 – Médiation et droit applicable</h2>
-<p>En cas de litige, l'utilisateur contacte d'abord l'éditeur (ekiroute.contact@gmail.com). Les présentes CGU sont soumises au droit français ; à défaut de solution amiable, les tribunaux français sont compétents, dans le respect des règles protectrices du consommateur.</p>
+<p>En cas de litige, l'utilisateur contacte d'abord l'éditeur (<a href="mailto:ekiroute.contact@gmail.com">ekiroute.contact@gmail.com</a>). Les présentes CGU sont soumises au droit français ; à défaut de solution amiable, les tribunaux français sont compétents, dans le respect des règles protectrices du consommateur.</p>
 
 <h2 id="mentions-legales">Mentions légales</h2>
 <h3>Éditeur</h3>
-<p>L'application Ekiroute et ce site sont édités à titre non professionnel par Ekiroute, éditeur particulier ayant choisi de ne pas publier ses coordonnées personnelles, conformément à l'article 6, III, 2 de la loi n° 2004-575 du 21 juin 2004 ; son identité a été communiquée à l'hébergeur. Contact : ekiroute.contact@gmail.com.</p>
+<p>L'application Ekiroute et ce site sont édités à titre non professionnel par Ekiroute, éditeur particulier ayant choisi de ne pas publier ses coordonnées personnelles, conformément à l'article 6, III, 2 de la loi n° 2004-575 du 21 juin 2004 ; son identité a été communiquée à l'hébergeur. Contact : <a href="mailto:ekiroute.contact@gmail.com">ekiroute.contact@gmail.com</a>.</p>
 <h3>Hébergement</h3>
 <ul>
 <li>Données de l'application : Supabase Inc., serveurs situés dans l'Union européenne (région Paris, France).</li>
@@ -90,7 +92,7 @@
 <p>Le nom Ekiroute, le logo « Ek », l'application, ses textes, ses écrans et son code sont la propriété de l'éditeur. Toute reproduction, même partielle, sans autorisation écrite est interdite. Uber, Bolt et Heetch sont des marques de leurs propriétaires respectifs ; Ekiroute n'est ni affilié, ni partenaire, ni approuvé par ces plateformes, dont les noms sont cités uniquement pour indiquer la compatibilité.</p>
 </div></main>
 <footer class="band"><div class="wrap">
-  <p>Ekiroute · ekiroute.contact@gmail.com</p>
+  <p>Ekiroute · <a href="mailto:ekiroute.contact@gmail.com">ekiroute.contact@gmail.com</a></p>
   <div style="display:flex;gap:18px;flex-wrap:wrap;align-items:center"><a href="cgu.html">CGU</a><a href="cgu.html#mentions-legales">Mentions légales</a><a href="confidentialite.html">Confidentialité</a><a href="suppression-compte.html">Supprimer mon compte</a></div>
 </div></footer>
 </body>
